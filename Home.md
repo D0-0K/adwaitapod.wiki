@@ -3,7 +3,7 @@
 
 Adwaitapod is a modern, feature-rich UI for Apple iPod classic models 5th, 5.5, 6th and 7th generations. Designed around the GNOME Foundation's [Human Interface Guidelines](https://developer.gnome.org/hig/index.html), adwaitapod aims to deliver a clean, consistant user experience that can be customised to fit your tastes and needs. Available in two variations, classic and simplified, both come in either light or dark mode with extra fonts, wallpapers and accent colours available from Github.
 ## Start here
-* **[Wiki TLDR]()**
+* **[Wiki TLDR](https://github.com/D0-0K/adwaitapod/wiki/Wiki-TLDR)**
 * [Installation Instructions]()
 * [Basic Operations]()
 * [Advanced Operations]()

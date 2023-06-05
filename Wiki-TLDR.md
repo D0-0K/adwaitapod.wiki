@@ -1,6 +1,8 @@
 # Wiki TLDR
 A brief summary of the most important parts of the wiki, with links to the relevant sections for more info
 
+# Links currently go nowhere
+
 ## Getting Started
 
 ### - [Requirements]()
@@ -21,20 +23,20 @@ Accessibility has been at the forefront of the design process. Features like scr
 
 ## Customising your experience
 
-### [User Preferences]()
+### - [User Preferences]()
 
 Adwaitapod features many custom settings that let you change how your experience feels and works without leaving your iPod. For example, you can make album art square instead of rounded, set just the Artist's name to show (or just the Album title), and even change the lockscreen out for an Always on Display!
 
-### [Extra Downloads]()
+### - [Extra Downloads]()
 
 The Github downloads section features a myriad of extras to even further customise your experience. 8 different Wallpaper styles can be applied to change up the Lockscreen experience, each with a light and dark variant. The accent colour pack also provides users with the option to change out the blue accents for something more personal, with options like yellow, green and red.
 
 
-### [Making your preferences Permanent]()
+### - [Making your preferences Permanent]()
 
 Often, changing themes, your preferences can be unfortunately lost due to how Rockbox works. With this in mind, the .cfg file for your chosen variant features the ability to make your preferences permanent. Each option is well documented and easy to change. There's also options for adding smooth scrolling text!
 
 
-### [Experimental Features]()
+### - [Experimental Features]()
 
 If your quickscreen buttons are set to the right settings, then adwaitapod will use a new, custom quickscreen style. This is far more user friendly and engaging, and is intended as a preview of what Rockbox could look like in the near future with the right changes.

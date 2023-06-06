@@ -94,7 +94,7 @@ There are several different ways to install adwaitapod. The simplest way is to u
 ***
 
 
-** Upgrading from previous versions
+## Upgrading from previous versions
 
 If you installed adwaitapod prior to the 12h of June 2023, then you may want to consider removing the previous version before upgrading. Version 3.0 is a complete rebuild of adwaitapod, and files from the previous version will not be removed or overwritten upon upgrading. So while not strictyl neccesary, it is highly recommended you remove the old version with the following steps:
 

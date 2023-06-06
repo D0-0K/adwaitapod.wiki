@@ -18,7 +18,7 @@ There are several different ways to install adwaitapod. The simplest way is to u
 ***
 
 
-## Installing via Rockbox Utility
+## Installing via Rockbox Utility (Easiest)
 
 [ image of the utility in use ]
 
@@ -66,7 +66,7 @@ There are several different ways to install adwaitapod. The simplest way is to u
    
      Boot into Rockbox on your iPod and go to _Settings_ -> _Theme Settings_ -> _Browse Theme Files_. Select your adwaitapod version, and enjoy!
 
-## Manual Installation via adwaitapod website
+## Manual Installation via adwaitapod website (Recommended)
 
 [ image of adwaitapod site ]
 

@@ -19,3 +19,6 @@ Adwaitapod is a modern, feature-rich UI for Apple iPod classic models 5th thru 7
 * **[Experimental Features](https://github.com/D0-0K/adwaitapod/wiki/Experimental-Features)**
 
   Learn about the new, experimental features you can use in adwaitapod.
+* **[Explicit Song Tag System](https://github.com/D0-0K/adwaitapod/wiki/Explicit-Tag-System)**
+
+  Tag your explicit song's filenames to show an explicit icon tag in the player.

@@ -37,3 +37,7 @@ Often, changing themes, your preferences can be unfortunately lost due to how Ro
 ## - [Experimental Features](https://github.com/D0-0K/adwaitapod/wiki/Experimental-Features)
 
 If your quickscreen buttons are set to the right settings, then adwaitapod will use a new, custom quickscreen style. This is far more user friendly and engaging, and is intended as a preview of what Rockbox could look like in the near future with the right changes.
+
+## - [Explicit Song Tag System](https://github.com/D0-0K/adwaitapod/wiki/Explicit-Tag-System)
+
+While Rockbox doesn't support Explicit metadata tags, adwaitapod classic has a custom system that can read an emoji from your song's filename and display an Explicit content icon in the player.

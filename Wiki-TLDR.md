@@ -4,7 +4,7 @@ A brief summary of the most important parts of the wiki, with links to the relev
 
 # Getting Started
 
-## - [Requirements]()
+## - [Requirements](https://github.com/D0-0K/adwaitapod/wiki/Installation-Instructions#dependencies)
 
 Rockbox is required for adwaitapod to work. The last release, 3.15, is recommended. However, the daily dev builds also work and are a slightly better experience currently. For any issues installing or using Rockbox, please go to the Rockbox Forums or other relevant channels like the subreddit or IRC server.
 
@@ -12,7 +12,7 @@ Rockbox is required for adwaitapod to work. The last release, 3.15, is recommend
 
 Automatic installation can be performed via the Rockbox Utility application, manual installation can be done with files download from the Rockbox [Themes site](themes.rockbox.org/), or the Github page's Downloads section. If installation is done via Rockbox (either site or application), the language support will be limited to Latin characters and you will need to install the extra language pack manually.
 
-### - [Using the Theme]()
+### - [Using the Theme](https://github.com/D0-0K/adwaitapod/wiki/Installation-Instructions#installing-the-theme)
 
 Adwaitapod has a lot going on! Check out the wiki page for each of the menus and players to understand their functions. Every page has diagrams as well as detailed information on functionality, customisation and known, but unfixable bugs and glitches. 
 

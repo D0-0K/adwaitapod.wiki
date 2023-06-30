@@ -68,6 +68,8 @@ There are several different ways to install adwaitapod. The simplest way is to u
 
 ## Manual Installation via adwaitapod website (Recommended)
 
+!!! This option is not available yet, however downloading from the Github Releases is the exact same and just as recommended. !!!
+
 [ image of adwaitapod site ]
 
 1. **Download the Theme Files.**

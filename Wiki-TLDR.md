@@ -22,7 +22,7 @@ Accessibility has been at the forefront of the design process. Features like scr
 
 # Customising your experience
 
-## - [User Preferences]()
+## - [User Preferences](https://github.com/D0-0K/adwaitapod/wiki/User-Preference-Settings)
 
 Adwaitapod features many custom settings that let you change how your experience feels and works without leaving your iPod. For example, you can make album art square instead of rounded, set just the Artist's name to show (or just the Album title), and even change the lockscreen out for an Always on Display!
 

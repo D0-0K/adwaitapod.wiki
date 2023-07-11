@@ -14,7 +14,7 @@ Currently the language pack enables Simplified Chinese, Japanese and Korean supp
 
 **To install**: choose the style you wish to use and go to it's folder in the downloaded Wallpaper Pack. Select which version or versions your use, then copy them to the following location on your iPod: .rockbox **->** wps. If asked to merge, select yes. You will need to reload adwaitapod on your iPod for the changes to take effect. 
 
-[image of the options]
+![image of the options](https://github.com/D0-0K/adwaitapod/blob/main/Wallpapers/Preview.png?raw=true)
 
 ## Accessibility Extras Pack
 

@@ -2,6 +2,6 @@ Rockbox unfortunately does not support the Explicit metadata tag used in songs, 
 
 ## Setup
 
-To set this up, take a song you wish to tag as explicit. Rename the file and place this 🅴 character at the very start. Rockbox is unable to read this character, so it wont be rendered anywhere in the system, however the theme can detect it and show the following results when playing our chosen file:
+To set this up, take a song you wish to tag as explicit. Open your chosen song in a metadata editor, Easytag for example, and look for the "Comment" section of our song's metadata. We want to make sure the first 8 characters spell "explicit", it does not matter if the existing comment is kept after this. Once complete, save the file and in the player you should now see the following icon when playing a song tagged as explicit.
 
 ![Player showing an E icon](https://github.com/D0-0K/adwaitapod/blob/main/Screenshots/720x540/classic/light/ExplicitIcon.png?raw=true)

@@ -10,12 +10,12 @@ Adwaitapod is a modern, feature-rich UI for Apple iPod classic models 5th thru 7
 * **[Installation Instructions](https://github.com/D0-0K/adwaitapod/wiki/Installation-Instructions)**
  
   Comprehensive installation guide, featuring every currently available way to download and install the theme.
+* **[Extra Downloads (CJK Languages and Wallpapers)](https://github.com/D0-0K/adwaitapod/wiki/Extra-Downloads)**
+ 
+  Learn how to install extra fonts packs, wallpapers and accessibility features.
 * **[User Preference Settings](https://github.com/D0-0K/adwaitapod/wiki/User-Preference-Settings)**
  
   A breakdown of the settings that can customise and personalise your adwaitapod experience further.
-* **[Extra Downloads](https://github.com/D0-0K/adwaitapod/wiki/Extra-Downloads)**
- 
-  Learn how to install extra fonts packs, wallpapers and accessibility features.
 * **[Experimental Features](https://github.com/D0-0K/adwaitapod/wiki/Experimental-Features)**
 
   Learn about the new, experimental features you can use in adwaitapod.

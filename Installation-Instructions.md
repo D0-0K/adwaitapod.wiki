@@ -22,7 +22,6 @@ There are several different ways to install adwaitapod. The simplest way is to u
 
 ![Rockbox Utility in use with a theme being chosen](https://github.com/D0-0K/adwaitapod/blob/main/Wiki/images/installation_01.png?raw=true)
 
-**!! Note: this version only has the english language font pack. Learn how to install the extra language font pack [here]()**
 
 1. **Download the Utility.**
   
@@ -44,7 +43,6 @@ There are several different ways to install adwaitapod. The simplest way is to u
 
 ![The Rockbox Themes Website](https://github.com/D0-0K/adwaitapod/blob/main/Wiki/images/installation_02.png?raw=true)
 
-**!! Note: this version only has the english language font pack. Learn how to install the extra language font pack [here]()**
 
 1. **Download the Theme Files.**
   

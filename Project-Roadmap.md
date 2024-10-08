@@ -1,5 +1,9 @@
 Planning for future updates to adwaitapod and detailing additions to the theme.
 
+## Overall Goal
+
+My biggest aim with the future of adwaitapod is to simplify the codebase as much as possible. Currently there are many differences between each variant of the adwaitapod, this has led to many bugs and lengthened development time. My current vision is for a unified sbs and wps file for light and dark variants of adwaitapod simplified and classic. These would take advantage of developments in vector graphics for Rockbox themes, so that bitmap images would only be used when strictly neccesary. In this vision, only colour codes would need to be changed between both version (something which could easily be automated with bash scripts).
+
 ## Adwaitapod 4.0
 * Update to the new menu system (requires tags to be added to rockbox to expose user menu selector colours)
 Adding the following:
